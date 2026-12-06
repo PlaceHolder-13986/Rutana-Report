@@ -654,15 +654,16 @@ Se ejecutó el backend desde ASP.NET Core y se verificó su comunicación con la
 Evidencias por incluir:
 
 - Captura de Swagger mostrando los controladores de IAM, Suscriptions, Fleet, CRM y Planning.
+![backend-execution-evidence-1.png](assets/images/cap4/backend-execution-evidence-1.png)
 
 - Captura del registro exitoso de una organización y su administrador.
-
+![backend-execution-evidence-2.png](assets/images/cap4/backend-execution-evidence-2.png)
 
 - Captura del inicio de sesión y de la obtención del token JWT.
-
+![backend-execution-evidence-3.png](assets/images/cap4/backend-execution-evidence-3.png)
 
 - Captura de la consulta de usuarios de una organización.
-
+![backend-execution-evidence-4.png](assets/images/cap4/backend-execution-evidence-4.png)
 
 
 
