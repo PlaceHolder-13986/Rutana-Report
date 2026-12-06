@@ -533,19 +533,323 @@ Durante el Sprint 2 se desarrolló la base de la aplicación móvil de Rutana en
 
 #### 4.2.3.1. Sprint Planning 3
 
-#### 4.2.3.2. Aspect Leaders and Collaborators
+| Sprint # | Sprint 3 |
+| --- | --- |
+| **Sprint Planning Background** | |
+| Date | 30/12/2026 |
+| Time | 09:30 (GMT-5) |
+| Location | Modalidad remota mediante Discord |
+| Prepared By | Equipo Rutana |
+| Attendees | Costa Morales, Christofer William <br /> Howard Robles, Guillermo Arturo <br /> Huaman Gallardo, Bruno Aldair <br /> Miraval Pomalaya, Rodrigo Jesus <br /> Ramirez Cabrera, Kenyi Efrain |
+| Sprint n-1 Review Summary | Durante el Sprint 2 se desarrolló la base de la aplicación móvil, incluyendo la gestión de usuarios, inicio de sesión, perfil, rutas, vehículos, equipos e incidencias. Además, se integraron los módulos principales del frontend y se inició la conexión con el backend. |
+| Sprint n-1 Retrospective Summary | Se acordó continuar con la integración completa entre Flutter y el backend, reforzar las pruebas automatizadas, completar la sincronización de las funcionalidades principales y preparar el despliegue de la aplicación y sus servicios. |
+| **Sprint Goal & User Stories** | |
+| Sprint 3 Goal | Completar e integrar las funcionalidades principales de Rutana entre la aplicación móvil y el backend REST. El equipo trabajará en la autenticación y gestión de usuarios, organizaciones, flota, rutas, incidencias y perfil; además, desplegará los servicios y realizará pruebas que permitan validar el flujo completo de una empresa, desde el aprovisionamiento del administrador hasta la ejecución de los viajes. |
+| Sum of Story Points | 58 puntos |
+
+### 4.2.3.2. Aspect Leaders and Collaborators
+
+Durante el Sprint 3, el equipo consolidó la integración completa de la aplicación Flutter con el backend REST y completó el despliegue de las funcionalidades principales. La colaboración se organizó mediante una matriz LACX, donde cada integrante lideró un componente y apoyó a los líderes de los demás componentes.
+
+| Team Member (Last Name, First Name) | GitHub Username | IAM | Suscriptions | Fleet | CRM | Planning |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|
+| Costa Morales, Christofer William | miniChorri | L | C | C | C | C |
+| Howard Robles, Guillermo Arturo | GuillermoPromac | C | L | C | C | C |
+| Huaman Gallardo, Bruno Aldair | BrunoHG10 | C | C | L | C | C |
+| Miraval Pomalaya, Rodrigo Jesus | RodMiraval | C | C | C | L | C |
+| Ramirez Cabrera, Kenyi Efrain | Kenyi15upc | C | C | C | C | L |
 
 #### 4.2.3.3. Sprint Backlog 3
 
+| # Orden | User Story Id | Título | Story Points |
+|---:|---|---|---:|
+| 4 | US01 | Crear cuenta | 3 |
+| 5 | US02 | Ingreso a la plataforma | 3 |
+| 6 | US03 | Creación de rol de equipo de transporte | 3 |
+| 7 | US04 | Gestión de permisos | 3 |
+| 8 | US05 | Gestión de roles del equipo de transporte | 3 |
+| 11 | US08 | Asignación del personal | 3 |
+| 12 | US09 | Registro de clientes | 2 |
+| 13 | US10 | Gestión de clientes | 3 |
+| 14 | US11 | Actualizar información de contacto | 2 |
+| 15 | US12 | Crear ubicación y asignarla a un cliente | 3 |
+| 16 | US13 | Reubicar una ubicación existente | 3 |
+| 17 | US14 | Inhabilitar ubicación | 2 |
+| 18 | US15 | Filtrar puntos por cliente en el mapa | 3 |
+| 19 | US16 | Agregar/Quitar puntos en una ruta | 3 |
+| 20 | US17 | Registrar vehículo | 2 |
+| 21 | US18 | Inhabilitar vehículo | 2 |
+| 26 | US23 | Vista previa de la ruta | 3 |
+| 29 | US26 | Filtrar entregas por estado | 3 |
+| 30 | US27 | Marcar entrega como completada | 3 |
+| 31 | US28 | Rechazar entrega y registrar motivo | 3 |
+| 32 | US29 | Asignación de flota a la ruta | 3 |
+
+**Total: 58 Story Points.** Los puntos corresponden a las estimaciones originales del Product Backlog. La integración con el backend, las pruebas y el despliegue se describen en las secciones de evidencia correspondientes y no se suman como historias independientes, ya que el Product Backlog proporcionado no les asigna IDs ni Story Points específicos.
+
+El equipo completó la integración REST de IAM, Suscriptions, Fleet, CRM y Planning. También incorporó almacenamiento seguro para el token de sesión y las incidencias locales, eliminó las dependencias obsoletas de SQLite, actualizó el perfil del usuario, corrigió los flujos de cierre de sesión y preparó el backend para su uso desde una base de datos MySQL desplegada.
+
 #### 4.2.3.4. Development Evidence for Sprint Review
+
+##### Aplicación móvil Flutter
+
+Durante el Sprint 3 se realizó la integración final de Flutter con el backend desplegado. Se incorporaron el almacenamiento seguro, las operaciones HTTP, la gestión de sesiones, la actualización del perfil, el manejo de miembros de la organización y el almacenamiento local cifrado de incidencias.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on |
+|---|---|---|---|---|---|
+| Rutana-App-Mobile-Flutter | `develop` | Por confirmar | feat: integrate REST API for authentication and member management | Integración de autenticación y gestión de miembros mediante la API. | 03/12/2026 |
+| Rutana-App-Mobile-Flutter | `develop` | Por confirmar | feat(iam): add profile fetching, updating, and sign out API integration | Incorporación de consulta y actualización del perfil y cierre de sesión mediante el backend. | 03/12/2026 |
+| Rutana-App-Mobile-Flutter | `fix/planning` → `develop` | Por confirmar | feat: add secure storage and HTTP dependencies | Incorporación de almacenamiento seguro y dependencias HTTP. | 03/12/2026 |
+| Rutana-App-Mobile-Flutter | `fix/planning` → `develop` | Por confirmar | refactor(routes): relocate incident management to routes module | Fusión del módulo de incidencias con el módulo de rutas y persistencia local segura. | 03/12/2026 |
+| Rutana-App-Mobile-Flutter | `main` | Por confirmar | feat: added the backend connection | Conexión final de la aplicación Flutter con el backend desplegado. | 06/12/2026 |
+| Rutana-App-Mobile-Flutter | `develop` | Por confirmar | refactor(home): update sign-out flow | Mejora del flujo de cierre de sesión y navegación. | 03/12/2026 |
+| Rutana-App-Mobile-Flutter | `develop` | Por confirmar | feat: update Android Gradle plugin and pubspec dependencies | Ajuste de configuración, plugins y dependencias del proyecto. | 02/12/2026 |
+
+##### Backend ASP.NET
+
+Durante el Sprint 3 se desplegó el backend y se configuró su conexión con una base de datos MySQL remota. También se incorporó la gestión de perfiles, el aprovisionamiento de administradores, la integración de verificación por correo y la actualización de los módulos IAM, Fleet y Planning.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on |
+|---|---|---|---|---|---|
+| Rutana-Backend | `main` | Por confirmar | feat: change default connection to use online mysql | Configuración de la conexión predeterminada hacia la base de datos MySQL remota. | 06/12/2026 |
+| Rutana-Backend | `main` | Por confirmar | feat: deleted the default connection and token for deployment | Eliminación de datos sensibles o valores de ejemplo antes del despliegue. | 06/12/2026 |
+| Rutana-Backend | `develop` | Por confirmar | feat(iam): add UpdateUserProfileCommand and update profile endpoint | Implementación del comando y del endpoint para actualizar el perfil autenticado. | 03/12/2026 |
+| Rutana-Backend | `develop` | Por confirmar | feat(iam): add ProvisionAdministratorCommand | Incorporación del aprovisionamiento de organizaciones y cuentas administradoras. | 03/12/2026 |
+| Rutana-Backend | `develop` | Por confirmar | feat(iam): enhance sign-up process with email verification | Incorporación de la verificación de correo en el registro. | 03/12/2026 |
+| Rutana-Backend | `develop` | Por confirmar | feat(planning): refactor delivery and route team identifiers | Ajuste de identificadores utilizados por rutas, equipos y entregas. | 03/12/2026 |
+| Rutana-Backend | `develop` | Por confirmar | feat(fleet): update JSON deserialization | Ajuste del manejo de ayudantes en los equipos. | 03/12/2026 |
+| Rutana-Backend | `develop` | Por confirmar | refactor(validation): improve organization creation method | Mejora de la validación y creación de organizaciones. | 03/12/2026 |
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
+Se implementaron pruebas unitarias, de widgets y pruebas BDD para validar las funcionalidades desarrolladas durante el Sprint 3. Las pruebas cubrieron perfil, incidencias, flota, equipos, rutas y gestión de usuarios.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on |
+|---|---|---|---|---|---|
+| Rutana-App-Mobile-Flutter | `develop` | Por confirmar | test(profile): add widget tests for profile screen functionality | Validación del perfil compartido entre la sesión y la pantalla principal. | 02/12/2026 |
+| Rutana-App-Mobile-Flutter | `develop` | Por confirmar | test: add incident flow tests | Prueba del reporte y seguimiento de incidencias en viajes. | 02/12/2026 |
+| Rutana-App-Mobile-Flutter | `develop` | Por confirmar | test(fleet): add vehicle and crew feature file | Definición de escenarios BDD de vehículos y equipos. | 12/11/2026 |
+| Rutana-App-Mobile-Flutter | `develop` | Por confirmar | test(fleet): add unit tests for vehicle and crew management | Incorporación de pruebas unitarias para la gestión de flota. | 12/11/2026 |
+| Rutana-App-Mobile-Flutter | `develop` | Por confirmar | test(fleet): implement BDD step definitions | Implementación de escenarios BDD en español para la gestión de vehículos y equipos. | 12/11/2026 |
+| Rutana-App-Mobile-Flutter | `develop` | Por confirmar | test: add incident repository tests | Validación del almacenamiento local, aislamiento por organización y resolución de incidencias. | 03/12/2026 |
+
+Las pruebas realizadas antes del cierre del Sprint 3 validaron:
+
+- La consulta y actualización del perfil.
+- El cierre de sesión y el aislamiento entre sesiones.
+- El almacenamiento y aislamiento de incidencias por organización.
+- La resolución de incidencias por roles con permisos de coordinación.
+- La navegación entre el menú principal y las distintas operaciones.
+- La integración de los repositorios con datos procedentes del backend REST.
+- La generación satisfactoria de un APK Android de depuración.
+
+También se registraron pruebas pendientes o incompatibles con versiones anteriores de la aplicación. Algunas pruebas unitarias continúan desarrollándose para adaptarse completamente a los métodos asincrónicos y a las respuestas REST actuales.
+
 #### 4.2.3.6. Execution Evidence for Sprint Review
+
+##### Ejecución del backend
+
+Se ejecutó el backend desde ASP.NET Core y se verificó su comunicación con la base de datos remota MySQL.
+
+Evidencias por incluir:
+
+- Captura de Swagger mostrando los controladores de IAM, Suscriptions, Fleet, CRM y Planning.
+![backend-execution-evidence-1.png](assets/images/cap4/backend-execution-evidence-1.png)
+
+- Captura del registro exitoso de una organización y su administrador.
+![backend-execution-evidence-2.png](assets/images/cap4/backend-execution-evidence-2.png)
+
+- Captura del inicio de sesión y de la obtención del token JWT.
+![backend-execution-evidence-3.png](assets/images/cap4/backend-execution-evidence-3.png)
+
+- Captura de la consulta de usuarios de una organización.
+![backend-execution-evidence-4.png](assets/images/cap4/backend-execution-evidence-4.png)
+
+
+
+
+
+##### Ejecución de la aplicación móvil
+
+Se compiló y probó la aplicación móvil Flutter usando sus repositorios REST.
+
+Evidencias por incluir:
+
+- Captura de inicio de sesión.
+- Captura del menú principal según el rol del usuario.
+- Captura del perfil y de su edición.
+- Captura de la gestión de vehículos y equipos.
+- Captura de la creación y publicación de una ruta.
+- Captura de la consulta de rutas asignadas desde el perfil de conductor.
+- Captura del registro de una incidencia.
+- Captura de resolución de una incidencia por un administrador o coordinador.
+- Captura del APK Android generado.
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
+##### IAM
+
+Este bounded context administra identidades, autenticación y permisos de los usuarios.
+
+| Método | Endpoint | Función |
+|---|---|---|
+| `POST` | `/api/v1/authentication/sign-in` | Verifica las credenciales, el estado activo y la verificación del correo; genera el token de autenticación. |
+| `POST` | `/api/v1/authentication/sign-up` | Registra una cuenta pública con rol de conductor o vincula una cuenta existente a una invitación válida. |
+| `GET` | `/api/v1/authentication/verify-email` | Verifica el correo mediante el token enviado al usuario. |
+| `POST` | `/api/v1/authentication/resend-verification` | Solicita el reenvío de un enlace de verificación. |
+| `GET` | `/api/v1/users/{id}` | Obtiene los datos de un usuario cuando pertenece a la misma organización que el solicitante. |
+| `PUT` | `/api/v1/users/me/profile` | Actualiza el nombre, apellido y teléfono del usuario autenticado. |
+| `GET` | `/api/v1/users/organization` | Lista los usuarios registrados dentro de la organización del solicitante. |
+| `POST` | `/api/v1/users/provision-administrator` | Crea una organización y su cuenta administradora mediante aprovisionamiento controlado. |
+| `PUT` | `/api/v1/users/{id}/role` | Cambia el rol de un usuario entre coordinador, conductor y ayudante. |
+| `PATCH` | `/api/v1/users/{id}/access` | Activa o desactiva el acceso de un usuario sin eliminar su historial. |
+| `DELETE` | `/api/v1/users/{id}/organization` | Retira al usuario de su organización y restablece su rol a `NotAssigned`. |
+| `GET` | `/api/v1/users/by-email` | Busca un usuario por correo dentro de los límites de acceso permitidos. |
+| `GET` | `/api/v1/invitations` | Lista las invitaciones asociadas al usuario autenticado. |
+| `POST` | `/api/v1/invitations` | Crea una invitación para incorporar un coordinador, conductor o ayudante a la organización. |
+| `GET` | `/api/v1/invitations/organization` | Lista las invitaciones enviadas por la organización. |
+| `GET` | `/api/v1/invitations/{id}` | Obtiene la información de una invitación si el usuario tiene autorización. |
+| `POST` | `/api/v1/invitations/{id}/accept` | Vincula al usuario invitado con la organización y el rol definidos en la invitación. |
+| `DELETE` | `/api/v1/invitations/{id}/cancel` | Cancela una invitación pendiente. |
+
+##### Suscriptions
+
+Este bounded context administra las organizaciones y sus datos básicos.
+
+| Método | Endpoint | Función |
+|---|---|---|
+| `POST` | `/api/v1/organization` | Crea una organización mediante la clave privada de aprovisionamiento del backend. |
+| `GET` | `/api/v1/organization/{organizationId}` | Obtiene los datos de una organización autorizada. |
+
+##### Fleet
+
+Este bounded context administra vehículos y equipos de trabajo.
+
+| Método | Endpoint | Función |
+|---|---|---|
+| `GET` | `/api/v1/vehicles` | Lista los vehículos de la organización autenticada. |
+| `GET` | `/api/v1/vehicles/{vehicleId}` | Consulta un vehículo de la organización. |
+| `POST` | `/api/v1/vehicles` | Registra un vehículo para la organización del administrador autenticado. |
+| `PUT` | `/api/v1/vehicles/{vehicleId}` | Actualiza la información del vehículo. |
+| `PATCH` | `/api/v1/vehicles/{vehicleId}/state` | Cambia el estado del vehículo entre habilitado y inactivo. |
+| `GET` | `/api/v1/organizations/{organizationId}/vehicles` | Lista los vehículos de una organización, con filtro opcional por estado. |
+| `GET` | `/api/v1/teams` | Lista los equipos y sus integrantes. |
+| `POST` | `/api/v1/teams` | Crea un equipo formado por un conductor y ayudantes activos. |
+| `PUT` | `/api/v1/teams/{teamId}` | Actualiza el nombre y la composición de un equipo. |
+| `PATCH` | `/api/v1/teams/{teamId}/status` | Cambia el estado activo o inactivo del equipo. |
+
+##### CRM
+
+Este bounded context administra clientes y puntos o ubicaciones de entrega.
+
+| Método | Endpoint | Función |
+|---|---|---|
+| `GET` | `/api/v1/clients` | Lista los clientes de la organización autenticada. |
+| `POST` | `/api/v1/clients` | Registra un cliente. |
+| `PUT` | `/api/v1/clients/{clientId}` | Actualiza los datos de un cliente. |
+| `PATCH` | `/api/v1/clients/{clientId}/status` | Cambia el estado activo o inactivo del cliente. |
+| `GET` | `/api/v1/organizations/{organizationId}/clients` | Consulta los clientes pertenecientes a una organización. |
+| `GET` | `/api/v1/locations` | Lista las ubicaciones disponibles para entregas. |
+| `POST` | `/api/v1/locations` | Registra una ubicación asociada a un cliente. |
+| `PUT` | `/api/v1/locations/{locationId}` | Actualiza una ubicación de entrega. |
+| `PATCH` | `/api/v1/locations/{locationId}/status` | Cambia el estado activo o inactivo de una ubicación. |
+
+##### Planning
+
+Este bounded context administra borradores, rutas publicadas y su ciclo operativo.
+
+| Método | Endpoint | Función |
+|---|---|---|
+| `POST` | `/api/v1/route-drafts` | Crea una ruta en estado borrador. |
+| `GET` | `/api/v1/route-drafts` | Lista los borradores por fecha de ejecución. |
+| `GET` | `/api/v1/route-drafts/{routeDraftId}` | Obtiene el detalle de una ruta en borrador. |
+| `PUT` | `/api/v1/route-drafts/{routeDraftId}` | Actualiza un borrador antes de su publicación. |
+| `PATCH` | `/api/v1/route-drafts/{routeDraftId}/status` | Cambia el estado del borrador, como su publicación. |
+| `DELETE` | `/api/v1/route-drafts/{routeDraftId}` | Elimina un borrador si todavía permite cambios. |
+| `GET` | `/api/v1/organizations/{organizationId}/route-drafts` | Lista los borradores pertenecientes a una organización. |
+| `GET` | `/api/v1/routes` | Lista las rutas públicas por fecha de ejecución. |
+| `GET` | `/api/v1/routes/{routeId}` | Obtiene el detalle de una ruta publicada. |
+| `GET` | `/api/v1/organizations/{organizationId}/routes` | Lista las rutas visibles para la organización; conductores y ayudantes solo ven las asignadas. |
+| `POST` | `/api/v1/routes/{routeId}/load-confirmation` | Confirma la carga de una ruta publicada. |
+| `POST` | `/api/v1/routes/{routeId}/dispatch` | Despacha una ruta luego de confirmar los datos operativos. |
+| `POST` | `/api/v1/routes/{routeId}/start` | Inicia una ruta asignada al conductor autenticado. |
+| `POST` | `/api/v1/routes/{routeId}/deliveries/{deliveryId}/result` | Registra el resultado de una entrega realizada, fallida o parcialmente atendida. |
+| `POST` | `/api/v1/routes/{routeId}/complete` | Cierra una ruta, validando que exista una resolución cuando quedan pendientes. |
+
+Las incidencias no tienen actualmente endpoints REST. El módulo móvil del Sprint 3 las almacena de forma segura en el dispositivo mediante `flutter_secure_storage`, separadas por organización y asociadas a los viajes visibles por el usuario.
+
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+##### Despliegue del backend
+
+El backend ASP.NET Core fue desplegado en Render y configurado para conectarse a una base de datos MySQL remota.
+
+Antes del despliegue se realizaron las siguientes actividades:
+
+- Configuración de una cadena de conexión disponible para el hosting.
+- Eliminación de los valores predeterminados de conexión y token del código fuente.
+- Configuración de variables de entorno para secretos de producción.
+- Compilación del proyecto ASP.NET Core.
+- Conexión del backend desplegado con la base de datos MySQL.
+- Verificación de los endpoints mediante Swagger y solicitudes autenticadas.
+- Uso de HTTPS para las comunicaciones públicas.
+
+Evidencias por incluir:
+
+- URL del backend desplegado.
+  https://rutana-api.onrender.com/swagger/index.html
+
+- Captura del servicio activo en Render.
+
+- Captura de Swagger.
+
+![backend-deploy-evidence.png](assets/images/cap4/backend-deploy-evidence.png)
+
+---
+
+- Captura de una solicitud exitosa a un endpoint protegido.
+
+![backend-evidence-2.png](assets/images/cap4/backend-evidence-2.png)
+
+---
+
+![backend-evidence-3.png](assets/images/cap4/backend-evidence-3.png)
+
+---
+
+- Captura de una solicitud no autorizada realizada sin token.
+
+![backend-evidence-1.png](assets/images/cap4/backend-evidence-1.png)
+
+---
+##### Despliegue de la aplicación móvil
+
+La aplicación Flutter fue configurada para comunicarse con la URL pública del backend mediante `API_BASE_URL`.
+
+El proceso de despliegue o distribución realizado incluyó:
+
+- Integración de `http` y `flutter_secure_storage`.
+- Eliminación de SQLite y `path` como dependencias locales obsoletas.
+- Configuración de Android y Gradle.
+- Compilación de un APK de depuración.
+- Prueba de inicio de sesión contra el backend desplegado.
+- Validación del almacenamiento seguro del token.
+
+Evidencias:
+
+- URL o dirección utilizada por Flutter para conectarse al backend.
+
+- Captura de la aplicación iniciando sesión.
+- Captura del APK generado.
+- Captura de una operación realizada contra el backend desplegado.
+- Captura de cierre de sesión y eliminación del token de sesión.
+- Captura de una cuenta con acceso restringido o sin permisos.
+
+### Estado final del Sprint 3
+
+Al finalizar el Sprint 3, el equipo logró integrar los módulos principales del frontend con el backend REST, desplegar el backend con una base de datos remota y preparar el cliente móvil para consumir el servicio. Las principales pendientes técnicas quedan relacionadas con completar todas las pruebas asincrónicas antiguas, habilitar la persistencia remota de incidencias y verificar los flujos finales en el entorno de producción.
+
+**Nota:** Las imágenes, enlaces, URLs, IDs completos y nombres exactos de ramas pueden reemplazarse en las tablas cuando se consolide la evidencia visual del despliegue.
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
