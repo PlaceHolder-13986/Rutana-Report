@@ -673,17 +673,48 @@ Evidencias por incluir:
 
 Se compiló y probó la aplicación móvil Flutter usando sus repositorios REST.
 
-Evidencias por incluir:
+Evidencias:
 
 - Captura de inicio de sesión.
+
+![alt text](assets/images/cap4/login_app.png)
+
 - Captura del menú principal según el rol del usuario.
+
+![alt text](assets/images/cap4/home_app.png)
+
 - Captura del perfil y de su edición.
+
+![alt text](assets/images/cap4/profile_app.png)
+
 - Captura de la gestión de vehículos y equipos.
+
+![alt text](assets/images/cap4/vehicles_app.png)
+
+
+![alt text](assets/images/cap4/teams_app.png)
+
 - Captura de la creación y publicación de una ruta.
+
+![alt text](assets/images/cap4/route_locations_app.png)
+
+![alt text](assets/images/cap4/route_teams_app.png)
+
+![alt text](assets/images/cap4/routes_app.png)
+
 - Captura de la consulta de rutas asignadas desde el perfil de conductor.
+
+![alt text](assets/images/cap4/routes_driver_app.png)
+
+![alt text](assets/images/cap4/profile_driver_app.png)
+
+
 - Captura del registro de una incidencia.
-- Captura de resolución de una incidencia por un administrador o coordinador.
-- Captura del APK Android generado.
+
+![alt text](assets/images/cap4/incidents_app.png)
+
+![alt text](assets/images/cap4/incident_create_app.png)
+
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -801,6 +832,8 @@ Evidencias por incluir:
 
 - Captura del servicio activo en Render.
 
+![alt text](assets/images/cap4/api_render.png)
+
 - Captura de Swagger.
 
 ![backend-deploy-evidence.png](assets/images/cap4/backend-deploy-evidence.png)
@@ -839,11 +872,20 @@ Evidencias:
 
 - URL o dirección utilizada por Flutter para conectarse al backend.
 
+URL: https://rutana-api.onrender.com/swagger/index.html
+
 - Captura de la aplicación iniciando sesión.
-- Captura del APK generado.
-- Captura de una operación realizada contra el backend desplegado.
+
+![alt text](assets/images/cap4/login_app.png)
+
+
 - Captura de cierre de sesión y eliminación del token de sesión.
+
+![alt text](assets/images/cap4/logout_app.png)
+
 - Captura de una cuenta con acceso restringido o sin permisos.
+
+![alt text](assets/images/cap4/restiction_app.png)
 
 ### Estado final del Sprint 3
 
@@ -852,6 +894,36 @@ Al finalizar el Sprint 3, el equipo logró integrar los módulos principales del
 **Nota:** Las imágenes, enlaces, URLs, IDs completos y nombres exactos de ramas pueden reemplazarse en las tablas cuando se consolide la evidencia visual del despliegue.
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
+
+Durante el Sprint 3, el equipo trabajó en paralelo sobre dos repositorios: Rutana-App-Mobile-Flutter y Rutana-Backend. Se mantuvo la matriz LACX: cada líder se responsabilizó de su bounded context (IAM, Suscriptions, Fleet, CRM y Planning) tanto en el backend como en la integración con la aplicación móvil, y el resto de integrantes participó como colaborador.
+
+Las principales prácticas de colaboración fueron:
+
+Desarrollo en ramas feature/* y fix/* (por ejemplo, fix/planning), integradas en develop y luego en main para el despliegue.
+Commits con Conventional Commits y alcance por módulo (feat(iam), feat(planning), feat(fleet), refactor(routes), test(profile)).
+Coordinación entre los equipos de backend y móvil para alinear contratos de la API (endpoints, DTOs e identificadores de rutas, equipos y entregas).
+Reuniones de seguimiento en Discord para revisar avances, resolver conflictos de integración y validar el despliegue en Render.
+
+
+Aplicación móvil
+
+Analíticos de colaboración
+
+![alt text](assets/images/cap4/Analytics_Colaborations_App_Flutter_3.png)
+
+Analíticos de commits de GitHub
+
+![alt text](assets/images/cap4/Analytics_Commitss_App_Flutter_3.png)
+
+Web Services
+
+Analíticos de colaboración
+
+![alt text](assets/images/cap4/Analytics_Colaborations_Backend_3.png)
+
+Analíticos de commits de GitHub
+
+![alt text](assets/images/cap4/Analytics_Commits_Backend_3.png)
 
 
 
