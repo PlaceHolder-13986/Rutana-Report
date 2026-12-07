@@ -666,9 +666,6 @@ Evidencias por incluir:
 ![backend-execution-evidence-4.png](assets/images/cap4/backend-execution-evidence-4.png)
 
 
-
-
-
 ##### Ejecución de la aplicación móvil
 
 Se compiló y probó la aplicación móvil Flutter usando sus repositorios REST.
@@ -887,7 +884,7 @@ URL: https://rutana-api.onrender.com/swagger/index.html
 
 ![alt text](assets/images/cap4/restiction_app.png)
 
-### Estado final del Sprint 3
+***Estado final del Sprint 3***
 
 Al finalizar el Sprint 3, el equipo logró integrar los módulos principales del frontend con el backend REST, desplegar el backend con una base de datos remota y preparar el cliente móvil para consumir el servicio. Las principales pendientes técnicas quedan relacionadas con completar todas las pruebas asincrónicas antiguas, habilitar la persistencia remota de incidencias y verificar los flujos finales en el entorno de producción.
 
